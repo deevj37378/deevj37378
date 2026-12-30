@@ -4,12 +4,13 @@ figuring my way out and building everyday for the fun of the game
 
 ## Open source
 
-**[Mifos / OpenMF](https://github.com/openMF)**, open-source banking software for financial inclusion. 7 merged PRs:
+**[Mifos / OpenMF](https://github.com/openMF)**, open-source banking software for financial inclusion. 8 merged PRs:
 
 | Merged PR | Repo |
 | --- | --- |
 | [Add, edit, enable and disable client addresses](https://github.com/openMF/mifos-x-web-app-react/pull/353) | mifos-x-web-app-react |
 | [Add, edit and delete client identities](https://github.com/openMF/mifos-x-web-app-react/pull/351) | mifos-x-web-app-react |
+| [Keep loan actions on the loan that was opened](https://github.com/openMF/web-app/pull/4940) | web-app |
 | [Let staff remove a payment from the individual collection sheet](https://github.com/openMF/web-app/pull/4778) | web-app |
 | [Send one payment per account from the individual collection sheet](https://github.com/openMF/web-app/pull/4676) | web-app |
 | [Load only the loan summary on loan transaction pages](https://github.com/openMF/web-app/pull/4522) | web-app |
