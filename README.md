@@ -17,6 +17,12 @@ figuring my way out and building everyday for the fun of the game
 | [Fix literal translations of the breadcrumb labels](https://github.com/openMF/web-app/pull/4420) | web-app |
 | [Translate the breadcrumb aria-labels](https://github.com/openMF/web-app/pull/4393) | web-app |
 
+**[Oppia](https://github.com/oppia/oppia)**, a free online learning platform. 1 merged PR:
+
+| Merged PR | Repo |
+| --- | --- |
+| [Migrate the community library browse and search test to Playwright](https://github.com/oppia/oppia/pull/28276) | oppia |
+
 In review: [Apache Fineract](https://github.com/apache/fineract/pulls/deevj37378) and [Oppia](https://github.com/oppia/oppia/pulls/deevj37378).
 
 ## Things I've built
