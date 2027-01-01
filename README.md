@@ -17,13 +17,19 @@ figuring my way out and building everyday for the fun of the game
 | [Fix literal translations of the breadcrumb labels](https://github.com/openMF/web-app/pull/4420) | web-app |
 | [Translate the breadcrumb aria-labels](https://github.com/openMF/web-app/pull/4393) | web-app |
 
+**[Apache Fineract](https://github.com/apache/fineract)**, the open-source core banking platform behind Mifos. 1 merged PR:
+
+| Merged PR | Repo |
+| --- | --- |
+| [Ignore share transactions after the dividend period end](https://github.com/apache/fineract/pull/7494) | fineract |
+
 **[Oppia](https://github.com/oppia/oppia)**, a free online learning platform. 1 merged PR:
 
 | Merged PR | Repo |
 | --- | --- |
 | [Migrate the community library browse and search test to Playwright](https://github.com/oppia/oppia/pull/28276) | oppia |
 
-In review: [Apache Fineract](https://github.com/apache/fineract/pulls/deevj37378) and [Oppia](https://github.com/oppia/oppia/pulls/deevj37378).
+In review: [Apache Fineract](https://github.com/apache/fineract/pulls/deevj37378), [Mifos](https://github.com/openMF/mifos-x-web-app-react/pulls/deevj37378) and [Oppia](https://github.com/oppia/oppia/pulls/deevj37378).
 
 ## Things I've built
 
